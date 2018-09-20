@@ -4,3 +4,4 @@
 
 ![](images/bit32.png)
 
+![](images/bit64.png)
