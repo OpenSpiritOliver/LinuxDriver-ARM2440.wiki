@@ -2,5 +2,5 @@
 
 ## Folder Name : pointer -> pointer.c
 
-
+![](images/bit32.png)
 
