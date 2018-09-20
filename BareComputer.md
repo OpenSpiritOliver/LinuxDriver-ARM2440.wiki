@@ -1,1 +1,0 @@
-# Pointer Type - char* and int*
